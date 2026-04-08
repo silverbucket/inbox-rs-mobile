@@ -1,6 +1,6 @@
 # Inbox RS Mobile
 
-Native iOS/Android capture client for Inbox RS. Drop in text, audio, photos, or video and send to your remoteStorage inbox.
+Native iOS/Android capture client for [Inbox RS](https://github.com/silverbucket/inbox-rs). Drop in text, audio, photos, or video and send to your remoteStorage inbox.
 
 ## Setup
 
